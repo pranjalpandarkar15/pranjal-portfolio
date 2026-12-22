@@ -1,0 +1,43 @@
+/* Breakpoints adapt layout, rather than hiding important content. */
+@media (max-width: 1000px) {
+  .hero-layout { gap: 35px; }
+  .hero { padding-block: 60px; }
+  .skills-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 780px) {
+  .container { width: calc(100% - 40px); }
+  .nav { flex-wrap: wrap; gap: 10px; padding: 12px 0; }
+  .nav-links { order: 3; width: 100%; justify-content: center; gap: 18px; font-size: .8rem; }
+  html { scroll-padding-top: 118px; }
+  .hero-layout, .about-layout, .certification-layout, .contact-layout { grid-template-columns: 1fr; gap: 28px; }
+  .hero-art { width: 100%; max-width: 520px; }
+  .section { padding-block: 55px; }
+  .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .next-project { flex-wrap: wrap; }
+  .next-project > div:nth-child(2) { flex: 1; min-width: 180px; }
+  .state-label { margin-left: 80px; }
+}
+@media (max-width: 520px) {
+  .container { width: calc(100% - 32px); }
+  .hero { padding-block: 44px; }
+  .hero h1 { font-size: clamp(2.8rem, 12vw, 4rem); }
+  .hero .eyebrow { font-size: .64rem; }
+  .avatar-panel { min-height: 290px; }
+  .avatar { width: 120px; height: 120px; font-size: 65px; }
+  .orbit-one { width: 190px; height: 190px; }
+  .orbit-two { width: 245px; height: 245px; }
+  .float-tag { font-size: .65rem; padding: 6px 8px; }
+  .project-grid, .experience-grid, .skills-grid { grid-template-columns: 1fr; }
+  .section-heading { align-items: start; flex-direction: column; }
+  .project-visual { min-height: 215px; }
+  .mock-window { max-width: 290px; }
+  .next-project { padding: 16px; }
+  .next-project > div:nth-child(2) { min-width: 0; flex: 1 1 100%; }
+  .state-label { margin-left: 0; }
+  .footer-layout { flex-direction: column; gap: 7px; }
+  .nav-contact { font-size: .76rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
