@@ -1,62 +1,63 @@
-# Pranjal Pandarkar | Developer Portfolio
 
-A responsive, interactive portfolio presenting my software development, machine learning, analytics projects, experience and skills.
+# Pranjal Pandarkar — Developer Portfolio
 
-## Run locally
+A modern, responsive and interactive personal portfolio
+showcasing my projects, technical skills, internships
+and development journey.
 
-Open `index.html` in a browser or VS Code Live Server. No npm install, frameworks, server, or build step is required.
+## Live Demo
+
+[Visit My Portfolio](https://pranjalpandarkar15.github.io/pranjal-portfolio/)
 
 ## Features
 
-- Four selectable color palettes: violet, ocean, emerald and coral
-- Dark/light mode with saved theme and color preference where localStorage is available
-- Animated hero role (with pause), accessible mobile menu, scroll progress and back-to-top
-- Project category filters, project search and native project detail dialogs
-- Responsive layouts, keyboard focus states and reduced-motion preferences
-- Latest ATS-friendly résumé PDF at `assets/resume/Pranjal_Pandarkar_Resume.pdf`
+- Modern and responsive user interface
+- Four customizable color themes
+- Dark and light mode
+- Interactive project filtering and search
+- Project details modal
+- Smooth scrolling and animations
+- Resume viewing
+- Mobile-friendly navigation
 
-## Project structure
+## Technologies Used
 
-```
-index.html
-css/
-  style.css
-  responsive.css
-  interactive.css
-  final.css
-js/
-  main.js
-assets/
-  resume/Pranjal_Pandarkar_Resume.pdf
-docs/
-README.md
-.nojekyll
-.gitignore
-```
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
+- Git and GitHub
+- GitHub Pages
 
-## Publish to GitHub Pages
+## Featured Projects
 
-Create an empty **public** repository named `pranjal-portfolio` (or use your existing portfolio repository). Upload all extracted files and folders **including index.html at the repository root**.
+- WanderLust — Full Stack Travel Listing Platform
+- Email Spam Detection System
+- Customer Churn Analysis
 
-Alternatively, from the extracted folder on your computer:
+## Run Locally
 
-```bash
-git init
-git add .
-git commit -m "Build professional interactive portfolio"
-git branch -M main
-git remote add origin https://github.com/pranjalpandarkar15/pranjal-portfolio.git
-git push -u origin main
-```
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
 
-For an existing repository, copy the updated files into the local clone and use git add, git commit and git push instead of adding a new remote.
+No additional package installation is required.
 
-In GitHub Settings → Pages, deploy from the main branch and / (root). Once the deployment succeeds, check the displayed live website URL and pin the repository on your profile.
+## What I Learned
 
-## Before publishing
+- Semantic HTML and accessibility
+- CSS Flexbox and Grid
+- Responsive web design
+- JavaScript DOM manipulation
+- Event handling and browser storage
+- Git version control
+- GitHub Pages deployment
 
-Review the résumé details, dates, degree title and skills. Only the supplied GitHub and LinkedIn profile URLs are used; add actual project repository links once you have verified them. The project artwork is illustrative and not actual project screenshots or measured charts. MessMate is not yet released. The updated ATS-friendly résumé includes the Skilled Nexis internship and the expected portfolio URL. It contains personal contact information; review it before publishing to a public repository. The portfolio URL becomes functional only after GitHub Pages deployment succeeds. Never publish API keys.
+## Connect With Me
 
-## Learning notes
+- [GitHub](https://github.com/pranjalpandarkar15)
+- [LinkedIn](https://www.linkedin.com/in/pranjal-pandarkar-59431a373/)
 
-The docs folder contains HTML/CSS and JavaScript learning guides. In final.css, CSS custom properties define each palette; main.js toggles data attributes, persists choices to localStorage, and manages the interface.
+---
+
+Designed and developed by Pranjal Pandarkar.
